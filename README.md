@@ -1,16 +1,16 @@
-# React + Vite
+# 🏆 BracketMaker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Generador interactivo de llaves y torneos de eliminación directa construido con **React**, **Vite** y **Tailwind CSS**.
 
-Currently, two official plugins are available:
+## Características
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Generación automática de brackets:** mezcla aleatoriamente a los participantes (4, 8 o 16 equipos/jugadores) con algoritmo Fisher-Yates y arma todas las rondas hasta la **Gran Final**.
+- **Avance interactivo por clics:** selecciona el ganador de cada partido para promoverlo automáticamente a la siguiente ronda.
+- **Reajuste limpio:** si cambias el ganador de un partido anterior, limpia el avance futuro de esa llave para evitar inconsistencias y muestra el banner del **Campeón**.
+- **Gestión rápida de participantes:** agrega nuevos equipos/jugadores, elimina cualquiera con un clic o limpia el tablero.
 
-## React Compiler
+## Ejecución en local
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev
